@@ -1,0 +1,7 @@
+{
+  "name": "Pulizia Madrid - Expertos en Fin de Obra",
+  "description": "Professional post-construction cleaning services targeting Spanish developers and construction firms in Madrid.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
